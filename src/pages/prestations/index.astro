@@ -20,7 +20,7 @@ const schema = breadcrumbSchema([
 
 <BaseLayout
   title="Prestations & tarifs drainage lymphatique à Reims"
-  description="5 prestations de drainage lymphatique à Reims : bien-être, récupération sportive, post-opératoire, grossesse & post-partum (80€) et cure silhouette 5 séances (350€). Réservation en ligne."
+  description="6 prestations de drainage lymphatique à Reims : bien-être, visage (45€), récupération sportive, post-opératoire, grossesse & post-partum (80€) et cure silhouette 5 séances (350€). Réservation en ligne."
   schema={schema}
 >
   <section class="relative overflow-hidden bg-[color:var(--color-cream)] py-16 md:py-20">
@@ -30,10 +30,10 @@ const schema = breadcrumbSchema([
 
     <div class="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
       <p class="text-xs md:text-sm font-semibold uppercase tracking-[0.25em] text-[color:var(--color-rose)] mb-3 mx-auto">Prestations & tarifs</p>
-      <h1 class="m-0">Drainage lymphatique à Reims : 5 prestations adaptées à chaque besoin</h1>
+      <h1 class="m-0">Drainage lymphatique à Reims : 6 prestations adaptées à chaque besoin</h1>
       <p class="mt-6 text-lg text-[color:var(--color-ink-muted)]">
         Chaque séance débute par un court échange pour adapter le protocole à votre état du jour, votre objectif et d'éventuelles contre-indications.
-        Tarifs entre <strong>80 €</strong> et <strong>350 €</strong> (cure 5 séances) — paiement au cabinet.
+        Tarifs entre <strong>45 €</strong> et <strong>350 €</strong> (cure 5 séances) — paiement au cabinet.
       </p>
     </div>
   </section>
@@ -41,7 +41,7 @@ const schema = breadcrumbSchema([
   <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 md:py-24">
     <SectionHeading eyebrow="Choisissez votre séance" title="Les prestations proposées" />
 
-    <!-- flex-wrap centré : la dernière ligne incomplète reste centrée (5 prestations) -->
+    <!-- flex-wrap centré : la dernière ligne incomplète reste centrée (6 prestations) -->
     <div class="flex flex-wrap justify-center gap-6">
       {services.map((service) => (
         <Card href={`/prestations/${service.id}`} class="fade-in w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col">

@@ -208,7 +208,7 @@ Au cabinet à **Bétheny** (agglomération de Reims), je reçois des clientes qu
 
 **À la prise de rendez-vous**, précisez dans le message que vous cherchez un **"accompagnement immunité / fatigue d'automne"**, j'adapterai le protocole.
 
-→ [Réserver une séance drainage bien-être](https://cal.eu/lea-drainage/drainage-bienetre)
+→ [Réserver une séance drainage bien-être](https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-bien-etre-60-min-80)
 
 ## FAQ — Vos questions sur drainage et immunité
 

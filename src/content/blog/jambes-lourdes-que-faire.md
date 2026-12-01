@@ -210,7 +210,7 @@ Au cabinet à **Bétheny (agglomération de Reims)** :
 - Focus sur les jambes selon votre demande
 - Conseils personnalisés pour prolonger l'effet à la maison
 
-→ [Réserver un drainage bien-être](https://cal.eu/lea-drainage/drainage-bienetre)
+→ [Réserver un drainage bien-être](https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-bien-etre-60-min-80)
 
 ## FAQ — Vos questions sur les jambes lourdes
 

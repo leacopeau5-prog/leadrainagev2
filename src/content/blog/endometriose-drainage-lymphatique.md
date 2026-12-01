@@ -156,7 +156,7 @@ Je vous accueille dans mon cabinet au **3 bis Allée Ambroise Croizat à Béthen
 
 Chaque séance commence par un **temps d'échange** : comment vous vous sentez aujourd'hui, où vous avez mal, ce dont vous avez besoin. Ici, vos douleurs sont prises au sérieux, et la séance s'adapte à vous, jamais l'inverse.
 
-👉 [Réserver une séance de drainage lymphatique bien-être](https://cal.eu/lea-drainage/drainage-bienetre)
+👉 [Réserver une séance de drainage lymphatique bien-être](https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-bien-etre-60-min-80)
 
 ---
 

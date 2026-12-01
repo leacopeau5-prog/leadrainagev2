@@ -1,6 +1,6 @@
 ---
 title: "Drainage lymphatique post-opératoire"
-order: 3
+order: 4
 summary: "Un accompagnement doux et ciblé après une chirurgie esthétique pour soutenir la récupération et favoriser un meilleur confort."
 duration: "60 minutes"
 frequency: "Protocole recommandé : 8 à 15 séances selon l'intervention, à raison de 2 à 3 par semaine les premières semaines"
@@ -8,7 +8,7 @@ icon: "lucide:stethoscope"
 featured: true
 heroImage: "../../assets/photos/hero-drainage-post-operatoire.jpg"
 heroAlt: "Consultation médicale post-opératoire : patiente échangeant avec un professionnel de santé en blouse blanche prenant des notes"
-bookingUrl: "https://cal.eu/lea-drainage/post-operatoire"
+bookingUrl: "https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-post-operatoire-60-min-80"
 forWho:
   - "Vous avez récemment bénéficié d'une liposuccion, d'un lifting, d'une abdominoplastie ou d'une chirurgie mammaire"
   - "Votre chirurgien vous a recommandé un drainage manuel post-opératoire"

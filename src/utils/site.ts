@@ -41,8 +41,8 @@ export const site = {
   // Réservation — Cal.com EU instance (RGPD-friendly, données en Europe)
   booking: {
     provider: 'cal.com' as const,
-    url: 'https://cal.eu/lea-drainage',
-    embedUrl: 'https://cal.eu/lea-drainage',
+    url: 'https://cal.com/lea-copeau-yzqyoj',
+    embedUrl: 'https://cal.com/lea-copeau-yzqyoj',
   },
 
   // Carte cadeau — lien de paiement Stripe (Payment Link)

@@ -241,6 +241,6 @@ Le résultat **définitif** d'une chirurgie esthétique avec drainage prend gén
 
 Si vous préparez une intervention ou que vous êtes en post-op à Reims, **contactez-moi avant votre 1re séance** pour qu'on échange sur votre situation. Je vous orienterai sereinement, même si finalement vous décidez de faire votre suivi ailleurs.
 
-→ [Voir la prestation Drainage post-opératoire](/prestations/drainage-post-operatoire) · [Réserver en ligne](https://cal.eu/lea-drainage/post-operatoire) · [Me contacter](/contact)
+→ [Voir la prestation Drainage post-opératoire](/prestations/drainage-post-operatoire) · [Réserver en ligne](https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-post-operatoire-60-min-80) · [Me contacter](/contact)
 
 *Article rédigé par Léa, praticienne en drainage lymphatique manuel à Bétheny (agglomération de Reims). Pour les protocoles post-opératoires, je travaille toujours en concertation avec le chirurgien de la patiente.*

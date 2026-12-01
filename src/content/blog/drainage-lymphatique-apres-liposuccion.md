@@ -202,7 +202,7 @@ Le cabinet se trouve au **3 bis Allée Ambroise Croizat à Bétheny**, avec un *
 
 **Pour réserver**, choisissez une séance « post-opératoire » et indiquez dans la note la **date et le type de votre intervention** : je préparerai votre séance en amont.
 
-👉 [Réserver ma séance post-opératoire en ligne](https://cal.eu/lea-drainage/post-operatoire)
+👉 [Réserver ma séance post-opératoire en ligne](https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-post-operatoire-60-min-80)
 
 Vous préparez votre opération ? N'hésitez pas à **réserver vos premières séances à l'avance** pour être sûre d'avoir des créneaux pendant les deux premières semaines, les plus importantes.
 

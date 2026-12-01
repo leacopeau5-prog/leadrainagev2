@@ -1,6 +1,6 @@
 ---
 title: "Cure silhouette — 5 séances"
-order: 5
+order: 6
 summary: "Un forfait de 5 séances rapprochées pour affiner la silhouette, réduire la rétention d'eau et retrouver une peau plus tonique. Tarif global : 350 €."
 duration: "60 minutes par séance"
 frequency: "5 séances sur 2 à 3 semaines pour maximiser les résultats"
@@ -8,7 +8,7 @@ icon: "lucide:gem"
 featured: true
 heroImage: "../../assets/photos/hero-cure-silhouette.jpg"
 heroAlt: "Ambiance spa avec serviette pliée, flacon de soin et tulipes roses"
-bookingUrl: "https://cal.eu/lea-drainage/cure-silhouette"
+bookingUrl: "https://cal.com/lea-copeau-yzqyoj/cure-silhouette-5-seances-350"
 forWho:
   - "Vous souhaitez affiner votre silhouette de façon naturelle"
   - "Vous avez une sensation de jambes lourdes et de rétention d'eau"

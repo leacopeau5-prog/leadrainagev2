@@ -223,7 +223,7 @@ Au cabinet à **Bétheny** (agglomération de Reims), je propose des séances de
 
 **À la prise de rendez-vous, précisez dans le message** que vous êtes en pré ou ménopause, j'adapterai le protocole et vérifierai les éventuelles contre-indications.
 
-→ [Réserver une séance drainage bien-être](https://cal.eu/lea-drainage/drainage-bienetre)
+→ [Réserver une séance drainage bien-être](https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-bien-etre-60-min-80)
 
 ## FAQ — Vos questions sur ménopause et drainage
 

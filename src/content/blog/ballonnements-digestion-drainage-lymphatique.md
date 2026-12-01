@@ -205,7 +205,7 @@ Au cabinet de Bétheny (agglomération de Reims), je propose des séances de **d
 - **Accessible** depuis Reims, Bétheny, Witry-lès-Reims, Cernay-lès-Reims, Saint-Brice-Courcelles
 - **Stationnement facile** à proximité
 
-→ [Réserver une séance drainage bien-être](https://cal.eu/lea-drainage/drainage-bienetre)
+→ [Réserver une séance drainage bien-être](https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-bien-etre-60-min-80)
 
 **À la réservation, précisez dans le message** que vous souhaitez un focus digestion / ventre — j'adapterai le protocole.
 

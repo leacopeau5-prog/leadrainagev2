@@ -1,12 +1,12 @@
 ---
 title: "Drainage lymphatique grossesse & post-partum"
-order: 4
+order: 5
 summary: "Une séance douce et sécurisée pour soulager jambes lourdes et gonflements pendant la grossesse, puis accompagner votre récupération après l'accouchement."
 duration: "60 minutes"
 frequency: "Pendant la grossesse : 1 séance toutes les 2 à 4 semaines à partir du 4e mois. Après l'accouchement : 3 à 5 séances rapprochées."
 icon: "lucide:baby"
 featured: true
-bookingUrl: "https://cal.eu/lea-drainage/drainage-lymphatique-grossesse-et-post-partum-60-min-80"
+bookingUrl: "https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-grossesse-et-post-partum-60-min-80"
 forWho:
   - "Vous êtes enceinte d'au moins 4 mois et avez l'accord de votre gynécologue ou sage-femme"
   - "Vous avez les jambes lourdes, les chevilles ou les pieds gonflés"

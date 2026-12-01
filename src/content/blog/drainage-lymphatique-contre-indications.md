@@ -243,7 +243,7 @@ Sans contre-indication particulière, le drainage **n'est pas dangereux pour un 
 
 Si vous avez un doute sur votre situation, **contactez-moi avant de réserver** : un échange rapide peut clarifier en 5 minutes ce qui vous semble compliqué.
 
-→ [Découvrir mes prestations](/prestations) · [Réserver une séance](https://cal.eu/lea-drainage) · [Me contacter](/contact)
+→ [Découvrir mes prestations](/prestations) · [Réserver une séance](https://cal.com/lea-copeau-yzqyoj) · [Me contacter](/contact)
 
 À très vite,
 Léa

@@ -8,7 +8,7 @@ icon: "lucide:sparkles"
 featured: true
 heroImage: "../../assets/photos/hero-bien-etre.jpg"
 heroAlt: "Femme recevant un drainage lymphatique du décolleté, mains apaisantes de la praticienne, ambiance cocooning"
-bookingUrl: "https://cal.eu/lea-drainage/drainage-bienetre"
+bookingUrl: "https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-bien-etre-60-min-80"
 forWho:
   - "Vous vous sentez fatiguée, tendue, avec les jambes lourdes"
   - "Vous cherchez un moment de pause pour vous"

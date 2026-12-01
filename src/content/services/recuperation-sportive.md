@@ -1,6 +1,6 @@
 ---
 title: "Drainage lymphatique récupération sportive"
-order: 2
+order: 3
 summary: "Une séance ciblée pour optimiser la récupération musculaire après l'effort, soulager les jambes lourdes et retrouver des sensations légères au plus vite."
 duration: "60 minutes"
 frequency: "Idéalement 24 à 48 h après une séance intense, ou en cure pendant une période de charge d'entraînement"
@@ -8,7 +8,7 @@ icon: "lucide:dumbbell"
 featured: true
 heroImage: "../../assets/photos/hero-recuperation-sportive.jpg"
 heroAlt: "Sportive concentrée sur un vélo de spinning en salle, séance de cardio intense"
-bookingUrl: "https://cal.eu/lea-drainage/recuperation-sportive"
+bookingUrl: "https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-recuperation-sportive-60-min-80"
 forWho:
   - "Vous pratiquez un sport de manière régulière (running, cyclisme, fitness, sports collectifs…)"
   - "Vous préparez ou enchaînez des compétitions, semis, marathons, trails"

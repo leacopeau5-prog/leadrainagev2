@@ -173,6 +173,6 @@ Mon cabinet est ouvert **samedi et dimanche de 10h à 18h**, ce qui colle bien a
 
 Si vous habitez **Reims, Bétheny, Witry-lès-Reims, Cernay-lès-Reims, Saint-Brice-Courcelles** ou un autre quartier du nord rémois, le cabinet est facilement accessible (5 à 15 minutes en voiture, parking aisé).
 
-→ [Découvrir la prestation détaillée](/prestations/recuperation-sportive) · [Réserver en ligne](https://cal.eu/lea-drainage/recuperation-sportive) · [Trouver le cabinet](/contact)
+→ [Découvrir la prestation détaillée](/prestations/recuperation-sportive) · [Réserver en ligne](https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-recuperation-sportive-60-min-80) · [Trouver le cabinet](/contact)
 
 *Article rédigé par Léa, praticienne en drainage lymphatique manuel à Bétheny (agglomération de Reims). Mis à jour en mai 2026.*

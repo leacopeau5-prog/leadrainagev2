@@ -12,7 +12,7 @@ export function localBusinessSchema() {
     telephone: site.contact.phone || undefined,
     email: site.contact.email || undefined,
     image: `${site.url}/og-default.jpg`,
-    priceRange: '80 € – 350 €',
+    priceRange: '45 € – 350 €',
     paymentAccepted: 'Espèces, Carte bancaire, Virement',
     currenciesAccepted: 'EUR',
     address: {

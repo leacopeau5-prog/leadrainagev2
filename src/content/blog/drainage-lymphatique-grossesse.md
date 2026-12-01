@@ -210,7 +210,7 @@ Dans tous ces cas : **on reporte et on s'en remet à votre médecin/sage-femme.*
 1. **Première fois** : envoyez-moi un message via la [page contact](/contact) en précisant votre terme, vos antécédents, et l'accord de votre sage-femme. Je vous confirme la pertinence de la séance avant la réservation.
 2. **Séances suivantes** : réservation en ligne directement.
 
-→ [Réserver une séance drainage bien-être](https://cal.eu/lea-drainage/drainage-bienetre) (la formule la plus adaptée pour la grossesse)
+→ [Réserver une séance drainage bien-être](https://cal.com/lea-copeau-yzqyoj/drainage-lymphatique-bien-etre-60-min-80) (la formule la plus adaptée pour la grossesse)
 
 ### Le cabinet est facilement accessible si vous habitez
 
