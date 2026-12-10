@@ -7,7 +7,7 @@ export function localBusinessSchema() {
     '@type': ['LocalBusiness', 'HealthAndBeautyBusiness'],
     '@id': `${site.url}/#localbusiness`,
     name: site.name,
-    description: `Cabinet de drainage lymphatique manuel à Bétheny (agglomération de Reims). Séances bien-être, post-opératoire, récupération sportive et cure silhouette. Sur rendez-vous samedi et dimanche.`,
+    description: `Cabinet de drainage lymphatique manuel à Bétheny (agglomération de Reims). Séances bien-être, visage, post-opératoire, récupération sportive, grossesse & post-partum et cure silhouette. Sur rendez-vous en soirée et le week-end.`,
     url: site.url,
     telephone: site.contact.phone || undefined,
     email: site.contact.email || undefined,
