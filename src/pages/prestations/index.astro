@@ -2,7 +2,6 @@
 import BaseLayout from '@layouts/BaseLayout.astro';
 import SectionHeading from '@components/ui/SectionHeading.astro';
 import Card from '@components/ui/Card.astro';
-import CitrusAccent from '@components/ui/CitrusAccent.astro';
 import CTASection from '@components/sections/CTASection.astro';
 import { Icon } from 'astro-icon/components';
 import { getCollection } from 'astro:content';
@@ -24,10 +23,6 @@ const schema = breadcrumbSchema([
   schema={schema}
 >
   <section class="relative overflow-hidden bg-[color:var(--color-cream)] py-16 md:py-20">
-    <!-- Agrumes décoratifs en background -->
-    <CitrusAccent size={180} variant="soft" opacity={0.08} rotation={-20} class="absolute top-8 -left-8 pointer-events-none hidden md:block" />
-    <CitrusAccent size={110} variant="soft" opacity={0.12} rotation={25} class="absolute bottom-6 right-12 pointer-events-none hidden md:block" />
-
     <div class="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
       <p class="text-xs md:text-sm font-semibold uppercase tracking-[0.25em] text-[color:var(--color-rose)] mb-3 mx-auto">Prestations & tarifs</p>
       <h1 class="m-0">Drainage lymphatique à Reims : 6 prestations adaptées à chaque besoin</h1>
@@ -45,14 +40,11 @@ const schema = breadcrumbSchema([
     <div class="flex flex-wrap justify-center gap-6">
       {services.map((service) => (
         <Card href={`/prestations/${service.id}`} class="fade-in w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col">
-          <div class="inline-flex items-center justify-center h-12 w-12 rounded-full bg-[color:var(--color-accent-100)] text-[color:var(--color-primary)] mb-4">
-            <Icon name={service.data.icon} class="h-6 w-6" aria-hidden="true" />
-          </div>
           <h2 class="text-xl m-0">{service.data.title}</h2>
           <p class="mt-3 text-sm text-[color:var(--color-ink-muted)] flex-1">{service.data.summary}</p>
           <div class="mt-5 pt-5 border-t border-[color:var(--color-taupe-100)] flex items-center justify-between text-xs text-[color:var(--color-ink-muted)]">
-            <span class="flex items-center gap-1.5"><Icon name="lucide:clock" class="h-4 w-4" aria-hidden="true" />{service.data.duration}</span>
-            <span class="text-[color:var(--color-rose)] font-semibold uppercase tracking-wider inline-flex items-center gap-1">
+            <span>{service.data.duration}</span>
+            <span class="text-[color:var(--color-primary)] font-semibold uppercase tracking-wider inline-flex items-center gap-1">
               Découvrir
               <Icon name="lucide:arrow-right" class="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
             </span>

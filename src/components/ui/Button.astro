@@ -1,5 +1,5 @@
 ---
-type Variant = 'primary' | 'secondary' | 'accent' | 'ghost';
+type Variant = 'primary' | 'secondary' | 'accent' | 'ghost' | 'light';
 type Size = 'sm' | 'md' | 'lg';
 
 interface Props {
@@ -27,7 +27,7 @@ const {
 const base = [
   'inline-flex items-center justify-center gap-2',
   'font-[var(--font-body)] font-semibold',
-  'rounded-full',
+  'rounded-full text-center md:whitespace-nowrap',
   'transition-all duration-200 ease-out',
   'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--color-accent)]',
   'disabled:opacity-50 disabled:cursor-not-allowed',
@@ -41,11 +41,14 @@ const sizes: Record<Size, string> = {
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-[color:var(--color-rose)] text-white hover:bg-[color:var(--color-rose-500)] shadow-[var(--shadow-soft)] hover:shadow-[var(--shadow-lift)]',
+    'bg-[color:var(--color-primary)] text-white hover:bg-[color:var(--color-primary-600)]',
   secondary:
-    'bg-[color:var(--color-cream)] text-[color:var(--color-primary)] border border-[color:var(--color-taupe-200)] hover:bg-white hover:border-[color:var(--color-rose)]',
+    'bg-transparent text-[color:var(--color-primary)] border border-[color:var(--color-primary)]/30 hover:border-[color:var(--color-primary)] hover:bg-white',
   accent:
-    'bg-[color:var(--color-accent)] text-[color:var(--color-primary)] hover:bg-[color:var(--color-accent-300)] shadow-[var(--shadow-soft)] hover:shadow-[var(--shadow-lift)]',
+    'bg-[color:var(--color-accent)] text-[color:var(--color-primary)] hover:bg-[color:var(--color-accent-300)]',
+  // Contour clair, pour les fonds bordeaux (header, bloc CTA)
+  light:
+    'bg-transparent text-white border border-white/50 hover:border-white hover:bg-white/10',
   ghost:
     'bg-transparent text-[color:var(--color-primary)] hover:bg-[color:var(--color-cream)]',
 };

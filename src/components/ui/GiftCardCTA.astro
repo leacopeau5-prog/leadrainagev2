@@ -6,7 +6,7 @@ import { site } from '@utils/site';
 interface Props {
   label?: string;
   size?: 'sm' | 'md' | 'lg';
-  variant?: 'primary' | 'secondary' | 'accent' | 'ghost';
+  variant?: 'primary' | 'secondary' | 'accent' | 'ghost' | 'light';
   fullWidth?: boolean;
   withIcon?: boolean;
 }
@@ -14,7 +14,7 @@ interface Props {
 const {
   label = 'Offrir une carte cadeau',
   size = 'md',
-  variant = 'secondary',
+  variant = 'light',
   fullWidth = false,
   withIcon = true,
 } = Astro.props;
