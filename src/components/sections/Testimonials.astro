@@ -9,11 +9,17 @@ import { Icon } from 'astro-icon/components';
 const reviewsUrl =
   'https://www.google.com/search?sca_esv=754e958c4027edbc&q=lea+drainage&sa=X&ved=2ahUKEwicyJuYkfWVAxXqVKQEHd9mFy4Q3PALegQILxAF';
 
-const rating = 4.9;
-const reviewCount = 19;
+const rating = 5.0;
+const reviewCount = 20;
 
 // Du plus récent au plus ancien (date = mois de visite indiqué par Google)
 const testimonials = [
+  {
+    text: "Une très belle découverte ! Un accueil chaleureux, beaucoup de douceur et un vrai professionnalisme. On se sent immédiatement à l'aise et entre de bonnes mains. Un agréable moment rien que pour soi. Merci pour cette belle expérience ! Je recommande sans hésitation.",
+    author: 'Gwenaelle Langet',
+    date: 'Décembre 2026',
+    stars: 5,
+  },
   {
     text: "Merci à Léa pour m'avoir apporté une sensation de légèreté et de bien-être après chaque séance de drainage lymphatique, merci pour son professionnalisme et sa gentillesse. Je recommande 👍.\nBonne continuation Léa et à l'année prochaine pour de nouvelles séances.",
     author: 'Lydie Poidevin',
@@ -146,7 +152,7 @@ function avatarFor(name: string, i: number) {
         target="_blank"
         rel="noopener noreferrer"
         class="inline-flex items-center gap-3 rounded-full bg-white border border-[color:var(--color-taupe-200)] px-5 py-3 shadow-[var(--shadow-soft)] hover:shadow-[var(--shadow-lift)] transition-all no-underline"
-        aria-label={`Voir les ${reviewCount} avis Google — note globale ${rating} sur 5`}
+        aria-label={`Voir les ${reviewCount} avis Google — note globale ${rating.toFixed(1).replace('.', ',')} sur 5`}
       >
         <!-- Logo Google (SVG officiel, couleurs) -->
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
