@@ -4,7 +4,7 @@ import BookingCTA from '@components/ui/BookingCTA.astro';
 import Button from '@components/ui/Button.astro';
 import CitrusAccent from '@components/ui/CitrusAccent.astro';
 import { Icon } from 'astro-icon/components';
-import logo from '@assets/logo/logo-lea-drainage-horizontal.png';
+import leaPhoto from '@assets/photos/lea-hero.jpg';
 ---
 
 <section class="relative overflow-hidden bg-[color:var(--color-cream)]">
@@ -62,19 +62,36 @@ import logo from '@assets/logo/logo-lea-drainage-horizontal.png';
         </ul>
       </div>
 
-      <!-- Visuel : logo en grand (temporaire, à remplacer par photo pro de Léa) -->
+      <!-- Visuel : portrait de Léa + badge avis Google -->
       <div class="fade-in relative flex justify-center lg:justify-end">
-        <div class="relative w-full max-w-md lg:max-w-lg">
-          <div class="rounded-[var(--radius-xl)] bg-white shadow-[var(--shadow-lift)] p-8 md:p-12">
-            <Image
-              src={logo}
-              alt="Léa Drainage — institut de drainage lymphatique à Bétheny, aux portes de Reims"
-              width={1017}
-              height={432}
-              class="w-full h-auto object-contain"
-              loading="eager"
-            />
-          </div>
+        <div class="relative w-full max-w-sm lg:max-w-md">
+          <Image
+            src={leaPhoto}
+            alt="Léa, praticienne en drainage lymphatique à Bétheny, souriante dans sa tenue de cabinet"
+            widths={[400, 700, 1050]}
+            sizes="(min-width: 1024px) 448px, (min-width: 640px) 384px, 90vw"
+            class="w-full aspect-[4/5] object-cover object-top rounded-[var(--radius-xl)] shadow-[var(--shadow-lift)]"
+            loading="eager"
+            fetchpriority="high"
+          />
+          <!-- Badge avis Google -->
+          <a
+            href="#avis"
+            class="absolute -bottom-5 left-4 sm:-left-6 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-[var(--shadow-lift)] no-underline hover:-translate-y-0.5 transition-transform"
+            aria-label="Note de 5 sur 5 sur Google, voir les avis"
+          >
+            <span class="flex gap-0.5" aria-hidden="true">
+              {[0, 1, 2, 3, 4].map(() => (
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="#E0AE3D">
+                  <path d="M10 15.27l-5.18 3.05 1.64-5.81L2 8.24l6-.52L10 2l2 5.72 6 .52-4.46 4.27 1.64 5.81z"/>
+                </svg>
+              ))}
+            </span>
+            <span class="text-sm leading-tight text-[color:var(--color-ink)]">
+              <strong class="block">5,0 sur Google</strong>
+              <span class="text-xs text-[color:var(--color-ink-muted)]">Voir les avis clientes</span>
+            </span>
+          </a>
         </div>
       </div>
     </div>
