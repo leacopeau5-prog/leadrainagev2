@@ -42,3 +42,6 @@ avant un temps calme pour revenir en douceur. Tarif : **45 €**.
 
 C'est le soin idéal pour un coup d'éclat avant un événement, une période de fatigue, ou simplement pour vous offrir
 une vraie pause en 45 minutes chrono. Ce soin s'adresse à tout le monde, femmes comme hommes.
+
+Envie d'en savoir plus avant de réserver ? Lisez mon article
+[Drainage lymphatique du visage : bienfaits, déroulé et pour qui ?](/blog/drainage-lymphatique-visage).
